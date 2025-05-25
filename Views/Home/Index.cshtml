@@ -1,0 +1,92 @@
+﻿@{
+    ViewData["Title"] = "Home Page";
+}
+<style>
+    .hero {
+        background: url('https://cdn.pixabay.com/photo/2021/12/01/15/24/recruitment-6838250_1280.png') no-repeat center center;
+        background-size: cover;
+        height: 100vh;
+        position: relative;
+        color: white;
+    }
+
+    .hero-overlay {
+        background-color: rgba(0, 0, 0, 0.6);
+        height: 100%;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        text-align: center;
+        padding: 2rem;
+    }
+
+    .hero h1 {
+        font-size: 3.5rem;
+        font-weight: bold;
+    }
+
+    .hero p {
+        font-size: 1.3rem;
+        margin-top: 1rem;
+    }
+
+    .btn-group-lg .btn {
+        padding: 0.75rem 2rem;
+        font-size: 1.1rem;
+    }
+
+    .features .card {
+        transition: transform 0.3s ease;
+    }
+
+        .features .card:hover {
+            transform: translateY(-5px);
+        }
+</style>
+
+<!-- Hero Section -->
+<section class="hero">
+    <div class="hero-overlay">
+        <h1>Welcome to Elevate Workforce Solutions</h1>
+        <p>Empowering individuals. Connecting talent. Creating opportunities across Nepal.</p>
+        <div class="btn-group-lg mt-4">
+            <a href="@Url.Action("Index", "JobListings")" class="btn btn-warning me-2">Browse Jobs</a>
+            <a asp-area="Identity" asp-page="/Account/Register" class="btn btn-outline-light me-2">Register</a>
+            <a asp-area="Identity" asp-page="/Account/Login" class="btn btn-outline-light">Login</a>
+        </div>
+    </div>
+</section>
+
+<!-- Features Section -->
+<section class="features py-5 bg-light">
+    <div class="container">
+        <h2 class="text-center mb-5">Why Elevate?</h2>
+        <div class="row g-4">
+            <div class="col-md-4">
+                <div class="card h-100 shadow-sm border-0 text-center">
+                    <div class="card-body">
+                        <h5 class="card-title">Equal Opportunities</h5>
+                        <p class="card-text">We believe everyone deserves access to meaningful work. Our portal ensures inclusive hiring for all.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card h-100 shadow-sm border-0 text-center">
+                    <div class="card-body">
+                        <h5 class="card-title">Transparent Hiring</h5>
+                        <p class="card-text">Track your applications and view clear job descriptions, requirements, and employer details.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card h-100 shadow-sm border-0 text-center">
+                    <div class="card-body">
+                        <h5 class="card-title">Access Anywhere</h5>
+                        <p class="card-text">Our platform is mobile-friendly and built to reach candidates from every corner of Nepal.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>

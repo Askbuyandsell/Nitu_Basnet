@@ -1,0 +1,50 @@
+﻿@model IEnumerable<ElevateWorkforceSolutions.Models.JobListing>
+@{
+    ViewData["Title"] = "Employer Dashboard";
+}
+<h1>Employer Dashboard</h1>
+@if (TempData["Success"] != null)
+{
+    <div class="alert alert-success" role="alert">
+        @TempData["Success"]
+    </div>
+}
+<p><a asp-action="Create" class="btn btn-primary">Create New Job</a></p>
+@if (!Model.Any())
+{
+    <div class="alert alert-info" role="alert">
+        No jobs posted yet. Click "Create New Job" to add a new job listing.
+    </div>
+}
+else
+{
+    <table class="table">
+        <thead>
+            <tr>
+                <th>Title</th>
+                <th>Location</th>
+                <th>JobType</th>
+                <th>Applications</th>
+                <th>Status</th>
+                <th>Actions</th>
+            </tr>
+        </thead>
+        <tbody>
+            @foreach (var item in Model)
+            {
+                <tr>
+                    <td>@item.Title</td>
+                    <td>@item.Location</td>
+                    <td>@item.JobType</td>
+                    <td>@item.Applications.Count</td>
+                    <td>@item.Status</td>
+                    <td>
+                        <a asp-action="Edit" asp-route-id="@item.Id">Edit</a> |
+                        <a asp-action="Details" asp-route-id="@item.Id">Details</a> |
+                        <a asp-action="Delete" asp-route-id="@item.Id">Delete</a>
+                    </td>
+                </tr>
+            }
+        </tbody>
+    </table>
+}

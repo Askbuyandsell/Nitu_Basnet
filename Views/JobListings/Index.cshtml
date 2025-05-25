@@ -1,0 +1,101 @@
+﻿@model IEnumerable<ElevateWorkforceSolutions.Models.JobListing>
+
+@{
+    ViewData["Title"] = "Job Listings";
+}
+
+<div class="container mt-4">
+    <h2>Job Listings</h2>
+    <form asp-action="Index" method="get" class="mb-3">
+        <div class="row g-3">
+            <div class="col-md-4">
+                <input type="text" name="search" class="form-control" placeholder="Search by title" value="@ViewBag.Search" />
+            </div>
+            <div class="col-md-3">
+                <input type="text" name="jobType" class="form-control" placeholder="Job Type (e.g., Full-Time)" value="@ViewBag.JobType" />
+            </div>
+            <div class="col-md-3">
+                <input type="text" name="location" class="form-control" placeholder="Location (e.g., Kathmandu)" value="@ViewBag.Location" />
+            </div>
+            <div class="col-md-2">
+                <button type="submit" class="btn btn-primary">Search</button>
+            </div>
+        </div>
+    </form>
+
+    @if (Model.Any())
+    {
+        <div class="row">
+            @foreach (var job in Model)
+            {
+                <div class="col-md-4 mb-3">
+                    <div class="card h-100">
+                        <div class="card-body">
+                            <h5 class="card-title">@(job.Title ?? "N/A")</h5>
+                            <p class="card-text">@(job.Description ?? "No description")</p>
+                            <p><strong>Location:</strong> @(job.Location ?? "N/A")</p>
+                            <p><strong>Job Type:</strong> @(job.JobType ?? "N/A")</p>
+                            <p><strong>Salary:</strong> @(job.SalaryRange ?? "Not specified")</p>
+                            <p><strong>Deadline:</strong> @(job.Deadline != default ? job.Deadline.ToShortDateString() : "N/A")</p>
+                            @if (User.IsInRole("JobSeeker"))
+                            {
+                                <form asp-controller="Applications" asp-action="Create" method="post" enctype="multipart/form-data">
+                                    @Html.AntiForgeryToken()
+                                    <input type="hidden" name="JobId" value="@job.Id" />
+                                    <div class="mb-2">
+                                        <label for="cvFile" class="form-label">Upload CV (PDF only)</label>
+                                        <input type="file" name="cvFile" id="cvFile" class="form-control" accept=".pdf" required />
+                                    </div>
+                                    @if (TempData[$"ApplyError_{job.Id}"] != null)
+                                    {
+                                        <div class="alert alert-danger" role="alert">
+                                            @TempData[$"ApplyError_{job.Id}"]
+                                        </div>
+                                    }
+                                    @if (TempData[$"ApplySuccess_{job.Id}"] != null)
+                                    {
+                                        <div class="alert alert-success" role="alert">
+                                            @TempData[$"ApplySuccess_{job.Id}"]
+                                        </div>
+                                    }
+                                    <button type="submit" class="btn btn-success">Apply</button>
+                                </form>
+                            }
+                            @if (User.IsInRole("Employer") && job.EmployerId == User.FindFirst(System.Security.Claims.ClaimTypes.NameIdentifier)?.Value)
+                            {
+                                <div class="mt-2">
+                                    <a asp-action="Edit" asp-controller="JobListings" asp-route-id="@job.Id" class="btn btn-warning btn-sm">Edit</a>
+                                    <a asp-action="Delete" asp-controller="JobListings" asp-route-id="@job.Id" class="btn btn-danger btn-sm">Delete</a>
+                                </div>
+                            }
+                            <a asp-action="Details" asp-controller="JobListings" asp-route-id="@job.Id" class="btn btn-info mt-2">Details</a>
+                        </div>
+                    </div>
+                </div>
+            }
+        </div>
+    }
+    else
+    {
+        <div class="alert alert-info" role="alert">
+            No jobs found. Try adjusting your search or check back later.
+        </div>
+    }
+
+    <nav aria-label="Page navigation">
+        <ul class="pagination justify-content-center">
+            <li class="page-item @(ViewBag.Page == 1 ? "disabled" : "")">
+                <a class="page-link" href="@Url.Action("Index", new { page = ViewBag.Page - 1, search = ViewBag.Search, jobType = ViewBag.JobType, location = ViewBag.Location })">Previous</a>
+            </li>
+            @for (int i = 1; i <= ViewBag.TotalPages; i++)
+            {
+                <li class="page-item @(i == ViewBag.Page ? "active" : "")">
+                    <a class="page-link" href="@Url.Action("Index", new { page = i, search = ViewBag.Search, jobType = ViewBag.JobType, location = ViewBag.Location })">@i</a>
+                </li>
+            }
+            <li class="page-item @(ViewBag.Page == ViewBag.TotalPages ? "disabled" : "")">
+                <a class="page-link" href="@Url.Action("Index", new { page = ViewBag.Page + 1, search = ViewBag.Search, jobType = ViewBag.JobType, location = ViewBag.Location })">Next</a>
+            </li>
+        </ul>
+    </nav>
+</div>

@@ -1,0 +1,109 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\Users\\User\\source\\repos\\ElevateWorkforceSolutions\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{FC093C98-064B-4128-A4BC-20AB7D057039}|ElevateWorkforceSolutions.csproj|e:\\users\\user\\source\\repos\\elevateworkforcesolutions\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{FC093C98-064B-4128-A4BC-20AB7D057039}|ElevateWorkforceSolutions.csproj|solutionrelative:views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FC093C98-064B-4128-A4BC-20AB7D057039}|ElevateWorkforceSolutions.csproj|e:\\users\\user\\source\\repos\\elevateworkforcesolutions\\views\\joblistings\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{FC093C98-064B-4128-A4BC-20AB7D057039}|ElevateWorkforceSolutions.csproj|solutionrelative:views\\joblistings\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FC093C98-064B-4128-A4BC-20AB7D057039}|ElevateWorkforceSolutions.csproj|e:\\users\\user\\source\\repos\\elevateworkforcesolutions\\views\\applications\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{FC093C98-064B-4128-A4BC-20AB7D057039}|ElevateWorkforceSolutions.csproj|solutionrelative:views\\applications\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FC093C98-064B-4128-A4BC-20AB7D057039}|ElevateWorkforceSolutions.csproj|e:\\users\\user\\source\\repos\\elevateworkforcesolutions\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{FC093C98-064B-4128-A4BC-20AB7D057039}|ElevateWorkforceSolutions.csproj|solutionrelative:views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FC093C98-064B-4128-A4BC-20AB7D057039}|ElevateWorkforceSolutions.csproj|e:\\users\\user\\source\\repos\\elevateworkforcesolutions\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{FC093C98-064B-4128-A4BC-20AB7D057039}|ElevateWorkforceSolutions.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "E:\\Users\\User\\source\\repos\\ElevateWorkforceSolutions\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "E:\\Users\\User\\source\\repos\\ElevateWorkforceSolutions\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAQAAABMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-05-25T19:30:05.782Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "E:\\Users\\User\\source\\repos\\ElevateWorkforceSolutions\\Views\\JobListings\\Create.cshtml",
+              "RelativeDocumentMoniker": "Views\\JobListings\\Create.cshtml",
+              "ToolTip": "E:\\Users\\User\\source\\repos\\ElevateWorkforceSolutions\\Views\\JobListings\\Create.cshtml",
+              "RelativeToolTip": "Views\\JobListings\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-05-25T19:29:58.813Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "E:\\Users\\User\\source\\repos\\ElevateWorkforceSolutions\\Views\\Applications\\Create.cshtml",
+              "RelativeDocumentMoniker": "Views\\Applications\\Create.cshtml",
+              "ToolTip": "E:\\Users\\User\\source\\repos\\ElevateWorkforceSolutions\\Views\\Applications\\Create.cshtml",
+              "RelativeToolTip": "Views\\Applications\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-05-25T19:29:53.782Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "E:\\Users\\User\\source\\repos\\ElevateWorkforceSolutions\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\Home\\Index.cshtml",
+              "ToolTip": "E:\\Users\\User\\source\\repos\\ElevateWorkforceSolutions\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-05-25T19:29:53.101Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "E:\\Users\\User\\source\\repos\\ElevateWorkforceSolutions\\appsettings.json",
+              "RelativeDocumentMoniker": "appsettings.json",
+              "ToolTip": "E:\\Users\\User\\source\\repos\\ElevateWorkforceSolutions\\appsettings.json",
+              "RelativeToolTip": "appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-05-25T10:08:50.717Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
