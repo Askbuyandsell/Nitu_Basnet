@@ -16,13 +16,13 @@
       <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\ElevateWorkforceSolutions.h6365sexot.bundle.scp.css'))</AssetFile>
       <Selectors><![CDATA[[]]]></Selectors>
       <EndpointProperties><![CDATA[[{"Name":"integrity","Value":"sha256-Z3W8Cta7vzqnLPTbijqKN7AmW\u002BWxAEMRPhKg8OwCh3I="}]]]></EndpointProperties>
-      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"no-cache"},{"Name":"Content-Length","Value":"1143"},{"Name":"Content-Type","Value":"text/css"},{"Name":"ETag","Value":"\u0022Z3W8Cta7vzqnLPTbijqKN7AmW\u002BWxAEMRPhKg8OwCh3I=\u0022"},{"Name":"Last-Modified","Value":"Sun, 25 May 2025 12:34:22 GMT"}]]]></ResponseHeaders>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"no-cache"},{"Name":"Content-Length","Value":"1143"},{"Name":"Content-Type","Value":"text/css"},{"Name":"ETag","Value":"\u0022Z3W8Cta7vzqnLPTbijqKN7AmW\u002BWxAEMRPhKg8OwCh3I=\u0022"},{"Name":"Last-Modified","Value":"Mon, 26 May 2025 12:47:26 GMT"}]]]></ResponseHeaders>
     </StaticWebAssetEndpoint>
     <StaticWebAssetEndpoint Include="_content/ElevateWorkforceSolutions/ElevateWorkforceSolutions.h6365sexot.bundle.scp.css">
       <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\ElevateWorkforceSolutions.h6365sexot.bundle.scp.css'))</AssetFile>
       <Selectors><![CDATA[[]]]></Selectors>
       <EndpointProperties><![CDATA[[{"Name":"fingerprint","Value":"h6365sexot"},{"Name":"integrity","Value":"sha256-Z3W8Cta7vzqnLPTbijqKN7AmW\u002BWxAEMRPhKg8OwCh3I="},{"Name":"label","Value":"_content/ElevateWorkforceSolutions/ElevateWorkforceSolutions.bundle.scp.css"}]]]></EndpointProperties>
-      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"1143"},{"Name":"Content-Type","Value":"text/css"},{"Name":"ETag","Value":"\u0022Z3W8Cta7vzqnLPTbijqKN7AmW\u002BWxAEMRPhKg8OwCh3I=\u0022"},{"Name":"Last-Modified","Value":"Sun, 25 May 2025 12:34:22 GMT"}]]]></ResponseHeaders>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"1143"},{"Name":"Content-Type","Value":"text/css"},{"Name":"ETag","Value":"\u0022Z3W8Cta7vzqnLPTbijqKN7AmW\u002BWxAEMRPhKg8OwCh3I=\u0022"},{"Name":"Last-Modified","Value":"Mon, 26 May 2025 12:47:26 GMT"}]]]></ResponseHeaders>
     </StaticWebAssetEndpoint>
     <StaticWebAssetEndpoint Include="_content/ElevateWorkforceSolutions/favicon.61n19gt1b8.ico">
       <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\favicon.ico'))</AssetFile>

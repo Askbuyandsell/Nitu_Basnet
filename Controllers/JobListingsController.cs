@@ -24,7 +24,7 @@ namespace ElevateWorkforceSolutions.Controllers
         [AllowAnonymous]
         public async Task<IActionResult> Index(int page = 1, string search = "", string jobType = "", string location = "")
         {
-            int pageSize = 10;
+            int pageSize = 5;
             var jobsQuery = _context.JobListings
                 .Where(j => j.Status == "Active")
                 .AsQueryable();
@@ -202,7 +202,7 @@ namespace ElevateWorkforceSolutions.Controllers
                 return NotFound();
 
             var applications = await _context.Applications.Where(a => a.JobId == id).ToListAsync();
-            _context.Applications.RemoveRange(applications); // Remove associated applications
+            _context.Applications.RemoveRange(applications); 
             _context.JobListings.Remove(jobListing);
             await _context.SaveChangesAsync();
             TempData["Success"] = $"Job '{jobListing.Title}' deleted successfully!";
