@@ -780,5 +780,41 @@
       <EndpointProperties><![CDATA[[{"Name":"integrity","Value":"sha256-tNRW6CbbGhsK2irFUQC58CVu1T/yLI4rKvPnOuXkYKU="}]]]></EndpointProperties>
       <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"no-cache"},{"Name":"Content-Length","Value":"67814"},{"Name":"Content-Type","Value":"application/pdf"},{"Name":"ETag","Value":"\u0022tNRW6CbbGhsK2irFUQC58CVu1T/yLI4rKvPnOuXkYKU=\u0022"},{"Name":"Last-Modified","Value":"Sun, 25 May 2025 12:36:09 GMT"}]]]></ResponseHeaders>
     </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/ElevateWorkforceSolutions/uploads/cvs/1c9a89de-10f7-48cc-823b-f0199d0588ec_AbhijitSitoula_CV.3c110ga6rm.pdf">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\uploads\cvs\1c9a89de-10f7-48cc-823b-f0199d0588ec_AbhijitSitoula_CV.pdf'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"fingerprint","Value":"3c110ga6rm"},{"Name":"integrity","Value":"sha256-/eLF8xmqvgL5jP\u002BWDLaGOaf8Lo\u002BCwkk1Xl4wUzTUO9k="},{"Name":"label","Value":"_content/ElevateWorkforceSolutions/uploads/cvs/1c9a89de-10f7-48cc-823b-f0199d0588ec_AbhijitSitoula_CV.pdf"}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"28333"},{"Name":"Content-Type","Value":"application/pdf"},{"Name":"ETag","Value":"\u0022/eLF8xmqvgL5jP\u002BWDLaGOaf8Lo\u002BCwkk1Xl4wUzTUO9k=\u0022"},{"Name":"Last-Modified","Value":"Mon, 26 May 2025 16:06:26 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/ElevateWorkforceSolutions/uploads/cvs/1c9a89de-10f7-48cc-823b-f0199d0588ec_AbhijitSitoula_CV.pdf">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\uploads\cvs\1c9a89de-10f7-48cc-823b-f0199d0588ec_AbhijitSitoula_CV.pdf'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"integrity","Value":"sha256-/eLF8xmqvgL5jP\u002BWDLaGOaf8Lo\u002BCwkk1Xl4wUzTUO9k="}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"no-cache"},{"Name":"Content-Length","Value":"28333"},{"Name":"Content-Type","Value":"application/pdf"},{"Name":"ETag","Value":"\u0022/eLF8xmqvgL5jP\u002BWDLaGOaf8Lo\u002BCwkk1Xl4wUzTUO9k=\u0022"},{"Name":"Last-Modified","Value":"Mon, 26 May 2025 16:06:26 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/ElevateWorkforceSolutions/uploads/cvs/75cbd8e6-49f2-4923-a3a0-4c4504f94c6c_AbhijitSitoula_CV.3c110ga6rm.pdf">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\uploads\cvs\75cbd8e6-49f2-4923-a3a0-4c4504f94c6c_AbhijitSitoula_CV.pdf'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"fingerprint","Value":"3c110ga6rm"},{"Name":"integrity","Value":"sha256-/eLF8xmqvgL5jP\u002BWDLaGOaf8Lo\u002BCwkk1Xl4wUzTUO9k="},{"Name":"label","Value":"_content/ElevateWorkforceSolutions/uploads/cvs/75cbd8e6-49f2-4923-a3a0-4c4504f94c6c_AbhijitSitoula_CV.pdf"}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"28333"},{"Name":"Content-Type","Value":"application/pdf"},{"Name":"ETag","Value":"\u0022/eLF8xmqvgL5jP\u002BWDLaGOaf8Lo\u002BCwkk1Xl4wUzTUO9k=\u0022"},{"Name":"Last-Modified","Value":"Mon, 26 May 2025 20:24:22 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/ElevateWorkforceSolutions/uploads/cvs/75cbd8e6-49f2-4923-a3a0-4c4504f94c6c_AbhijitSitoula_CV.pdf">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\uploads\cvs\75cbd8e6-49f2-4923-a3a0-4c4504f94c6c_AbhijitSitoula_CV.pdf'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"integrity","Value":"sha256-/eLF8xmqvgL5jP\u002BWDLaGOaf8Lo\u002BCwkk1Xl4wUzTUO9k="}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"no-cache"},{"Name":"Content-Length","Value":"28333"},{"Name":"Content-Type","Value":"application/pdf"},{"Name":"ETag","Value":"\u0022/eLF8xmqvgL5jP\u002BWDLaGOaf8Lo\u002BCwkk1Xl4wUzTUO9k=\u0022"},{"Name":"Last-Modified","Value":"Mon, 26 May 2025 20:24:22 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/ElevateWorkforceSolutions/uploads/cvs/8f335a32-5427-4cfa-9ca3-2a7c14fbe681_Velvrin_CV.jedium49ci.pdf">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\uploads\cvs\8f335a32-5427-4cfa-9ca3-2a7c14fbe681_Velvrin_CV.pdf'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"fingerprint","Value":"jedium49ci"},{"Name":"integrity","Value":"sha256-pXWHv4pGwbDPWiHTJGrGGy0n8eeWpWd45IKpmGRNUxg="},{"Name":"label","Value":"_content/ElevateWorkforceSolutions/uploads/cvs/8f335a32-5427-4cfa-9ca3-2a7c14fbe681_Velvrin_CV.pdf"}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"28335"},{"Name":"Content-Type","Value":"application/pdf"},{"Name":"ETag","Value":"\u0022pXWHv4pGwbDPWiHTJGrGGy0n8eeWpWd45IKpmGRNUxg=\u0022"},{"Name":"Last-Modified","Value":"Mon, 26 May 2025 13:04:59 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/ElevateWorkforceSolutions/uploads/cvs/8f335a32-5427-4cfa-9ca3-2a7c14fbe681_Velvrin_CV.pdf">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\uploads\cvs\8f335a32-5427-4cfa-9ca3-2a7c14fbe681_Velvrin_CV.pdf'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"integrity","Value":"sha256-pXWHv4pGwbDPWiHTJGrGGy0n8eeWpWd45IKpmGRNUxg="}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"no-cache"},{"Name":"Content-Length","Value":"28335"},{"Name":"Content-Type","Value":"application/pdf"},{"Name":"ETag","Value":"\u0022pXWHv4pGwbDPWiHTJGrGGy0n8eeWpWd45IKpmGRNUxg=\u0022"},{"Name":"Last-Modified","Value":"Mon, 26 May 2025 13:04:59 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
   </ItemGroup>
 </Project>

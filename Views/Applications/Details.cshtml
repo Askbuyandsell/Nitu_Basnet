@@ -1,29 +1,67 @@
 ﻿@model ElevateWorkforceSolutions.Models.Application
 
 @{
-    ViewData["Title"] = "Details";
+    ViewData["Title"] = "Application Details";
 }
 
 <!DOCTYPE html>
 <html>
 <head>
-    <title>Application Details</title>
+    <title>@ViewData["Title"]</title>
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet" />
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css" rel="stylesheet">
 </head>
 <body>
-    <div class="container mt-4">
-        <h2>Application Details</h2>
-        <div class="card">
+    <div class="container mt-5">
+        <div class="card shadow-lg">
+            <div class="card-header bg-primary text-white d-flex justify-content-between align-items-center">
+                <h4 class="mb-0"><i class="bi bi-file-earmark-text"></i> Application Details</h4>
+                <a asp-action="Index" class="btn btn-light btn-sm"><i class="bi bi-arrow-left-circle"></i> Back to List</a>
+            </div>
             <div class="card-body">
-                <p><strong>Job Title:</strong> @Model.Job.Title</p>
-                <p><strong>Applicant:</strong> @Model.Applicant.Name</p>
-                <p><strong>Application Date:</strong> @Model.ApplicationDate.ToShortDateString()</p>
-                <p><strong>Status:</strong> @Model.Status</p>
-                <p><strong>CV File Path:</strong> @Model.CVFilePath</p>
+                <ul class="list-group list-group-flush">
+                    <li class="list-group-item">
+                        <strong><i class="bi bi-briefcase"></i> Job Title:</strong> @Model.Job?.Title ?? "N/A"
+                    </li>
+                    <li class="list-group-item">
+                        <strong><i class="bi bi-person"></i> Applicant:</strong> @Model.Applicant?.Name ?? "N/A"
+                    </li>
+                    <li class="list-group-item">
+                        <strong><i class="bi bi-calendar-check"></i> Application Date:</strong> @Model.ApplicationDate.ToShortDateString()
+                    </li>
+                    <li class="list-group-item">
+                        <strong><i class="bi bi-hourglass-split"></i> Status:</strong>
+                        @if (Model.Status == "Approved")
+                        {
+                            <span class="badge bg-success">Approved</span>
+                        }
+                        else if (Model.Status == "Rejected")
+                        {
+                            <span class="badge bg-danger">Rejected</span>
+                        }
+                        else
+                        {
+                            <span class="badge bg-warning text-dark">Pending</span>
+                        }
+                    </li>
+                    <li class="list-group-item">
+                        <strong><i class="bi bi-file-earmark-arrow-down"></i> CV File:</strong>
+                        @if (!string.IsNullOrEmpty(Model.CVFilePath))
+                        {
+                            <a href="@Url.Action("DownloadCV", "Applications", new { id = Model.Id })" class="btn btn-outline-primary btn-sm ms-2">
+                                <i class="bi bi-download"></i> Download CV
+                            </a>
+                        }
+                        else
+                        {
+                            <span class="text-muted">Not uploaded</span>
+                        }
+                    </li>
+                </ul>
             </div>
         </div>
-        <a asp-action="Index" class="btn btn-secondary mt-3">Back to List</a>
     </div>
+
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
 </body>
 </html>

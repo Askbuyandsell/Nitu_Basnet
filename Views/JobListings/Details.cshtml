@@ -3,45 +3,101 @@
 @{
     ViewData["Title"] = "Job Details";
 }
+<link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css" rel="stylesheet">
 
-<div class="container mt-4">
-    <h2>Job Details</h2>
-    <div class="card">
-        <div class="card-body">
-            <h5 class="card-title">@Model.Title</h5>
-            <p class="card-text"><strong>Description:</strong> @Model.Description</p>
-            <p><strong>Location:</strong> @Model.Location</p>
-            <p><strong>Job Type:</strong> @Model.JobType</p>
-            <p><strong>Salary:</strong> @(Model.SalaryRange ?? "Not specified")</p>
-            <p><strong>Deadline:</strong> @(Model.Deadline != default ? Model.Deadline.ToShortDateString() : "N/A")</p>
-            <p><strong>Status:</strong> @(Model.Status ?? "Open")</p>
-            <p><strong>Posted by:</strong> @(Model.Employer?.Name ?? "Unknown")</p>
+<style>
+    .job-detail-container {
+        background-color: #f8f9fa;
+        border-radius: 12px;
+        padding: 2rem;
+        box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    }
 
-            @if (User.IsInRole("JobSeeker"))
-            {
+    .job-detail-header {
+        border-bottom: 1px solid #dee2e6;
+        margin-bottom: 1.5rem;
+    }
+
+        .job-detail-header h2 {
+            margin-bottom: 0.5rem;
+            color: #0d6efd;
+        }
+
+    .job-detail-body p {
+        margin-bottom: 0.7rem;
+        font-size: 1rem;
+    }
+
+    .job-info-label {
+        font-weight: 600;
+    }
+
+    .badge-info {
+        background-color: #e9ecef;
+        font-size: 0.85rem;
+        padding: 0.35em 0.6em;
+        border-radius: 0.5rem;
+        margin-right: 0.5rem;
+    }
+</style>
+
+<div class="container mt-5">
+    <div class="job-detail-container">
+        <div class="job-detail-header">
+            <h2>@Model.Title</h2>
+            <div class="mb-2">
+                <span class="badge-info"><i class="bi bi-geo-alt-fill"></i> @Model.Location</span>
+                <span class="badge-info"><i class="bi bi-briefcase-fill"></i> @Model.JobType</span>
+                <span class="badge-info"><i class="bi bi-calendar-event-fill"></i> Deadline: @(Model.Deadline != default ? Model.Deadline.ToShortDateString() : "N/A")</span>
+            </div>
+        </div>
+
+        <div class="job-detail-body">
+            <p><span class="job-info-label">Description:</span> @Model.Description</p>
+            <p><span class="job-info-label">Salary:</span> @(Model.SalaryRange ?? "Not specified")</p>
+            <p><span class="job-info-label">Status:</span> @(Model.Status ?? "Open")</p>
+            <p><span class="job-info-label">Posted by:</span> @(Model.Employer?.Name ?? "Unknown")</p>
+        </div>
+
+        @if (User.IsInRole("JobSeeker"))
+        {
+            <hr />
+            <div class="mt-4">
+                <h5 class="mb-3 text-success"><i class="bi bi-file-earmark-arrow-up"></i> Submit Your Application</h5>
                 <form asp-controller="Applications" asp-action="Create" method="post" enctype="multipart/form-data">
                     @Html.AntiForgeryToken()
                     <input type="hidden" name="JobId" value="@Model.Id" />
+
                     <div class="mb-3">
                         <label for="cvFile" class="form-label">Upload CV (PDF only, max 5MB)</label>
                         <input type="file" name="cvFile" id="cvFile" class="form-control" accept=".pdf" required />
                     </div>
+
                     @if (TempData[$"ApplyError_{Model.Id}"] != null)
                     {
-                        <div class="alert alert-danger" role="alert">
+                        <div class="alert alert-danger">
                             @TempData[$"ApplyError_{Model.Id}"]
                         </div>
                     }
+
                     @if (TempData[$"ApplySuccess_{Model.Id}"] != null)
                     {
-                        <div class="alert alert-success" role="alert">
+                        <div class="alert alert-success">
                             @TempData[$"ApplySuccess_{Model.Id}"]
                         </div>
                     }
-                    <button type="submit" class="btn btn-success">Apply</button>
+
+                    <button type="submit" class="btn btn-success">
+                        <i class="bi bi-send-fill"></i> Apply Now
+                    </button>
                 </form>
-            }
-            <a asp-action="Index" asp-controller="JobListings" class="btn btn-secondary mt-3">Back to List</a>
+            </div>
+        }
+
+        <div class="mt-4">
+            <a asp-action="Index" asp-controller="JobListings" class="btn btn-outline-secondary">
+                <i class="bi bi-arrow-left"></i> Back to Listings
+            </a>
         </div>
     </div>
 </div>

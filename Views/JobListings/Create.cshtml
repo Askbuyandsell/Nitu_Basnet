@@ -2,65 +2,86 @@
 @{
     ViewData["Title"] = "Create Job Listing";
 }
-<h1>Create Job Listing</h1>
-@if (ViewData.ModelState.Any(x => x.Value.Errors.Any()))
-{
-    <div class="alert alert-danger" role="alert">
-        <strong>Please correct the following errors:</strong>
-        <ul>
-            @foreach (var modelState in ViewData.ModelState.Values)
+
+<div class="container mt-5">
+    <div class="card shadow-lg">
+        <div class="card-header bg-primary text-white d-flex justify-content-between align-items-center">
+            <h4 class="mb-0"><i class="bi bi-plus-circle"></i> Create Job Listing</h4>
+        </div>
+        <div class="card-body">
+
+            @if (ViewData.ModelState.Any(x => x.Value.Errors.Any()))
             {
-                foreach (var error in modelState.Errors)
-                {
-                    <li>@error.ErrorMessage</li>
-                }
+                <div class="alert alert-danger">
+                    <strong><i class="bi bi-exclamation-triangle"></i> Please correct the following errors:</strong>
+                    <ul>
+                        @foreach (var modelState in ViewData.ModelState.Values)
+                        {
+                            foreach (var error in modelState.Errors)
+                            {
+                                <li>@error.ErrorMessage</li>
+                            }
+                        }
+                    </ul>
+                </div>
             }
-        </ul>
+
+            <form asp-action="Create" method="post">
+                <div asp-validation-summary="ModelOnly" class="text-danger"></div>
+
+                <div class="row g-3">
+                    <div class="col-md-6">
+                        <label asp-for="Title" class="form-label fw-bold"><i class="bi bi-card-heading"></i> Job Title</label>
+                        <input asp-for="Title" class="form-control" placeholder="e.g. Software Engineer" required />
+                        <span asp-validation-for="Title" class="text-danger small"></span>
+                    </div>
+
+                    <div class="col-md-6">
+                        <label asp-for="Location" class="form-label fw-bold"><i class="bi bi-geo-alt"></i> Location</label>
+                        <input asp-for="Location" class="form-control" placeholder="e.g. New York, NY" required />
+                        <span asp-validation-for="Location" class="text-danger small"></span>
+                    </div>
+
+                    <div class="col-md-6">
+                        <label asp-for="JobType" class="form-label fw-bold"><i class="bi bi-briefcase"></i> Job Type</label>
+                        <select asp-for="JobType" class="form-select" required>
+                            <option value="">-- Select Job Type --</option>
+                            <option value="Full-Time">Full-Time</option>
+                            <option value="Part-Time">Part-Time</option>
+                            <option value="Contract">Contract</option>
+                            <option value="Remote">Remote</option>
+                        </select>
+                        <span asp-validation-for="JobType" class="text-danger small"></span>
+                    </div>
+
+                    <div class="col-md-6">
+                        <label asp-for="SalaryRange" class="form-label fw-bold"><i class="bi bi-currency-dollar"></i> Salary Range</label>
+                        <input asp-for="SalaryRange" class="form-control" placeholder="e.g. $60,000 - $80,000" />
+                        <span asp-validation-for="SalaryRange" class="text-danger small"></span>
+                    </div>
+
+                    <div class="col-md-6">
+                        <label asp-for="Deadline" class="form-label fw-bold"><i class="bi bi-calendar-event"></i> Application Deadline</label>
+                        <input asp-for="Deadline" type="date" class="form-control" value="@DateTime.Today.AddDays(7).ToString("yyyy-MM-dd")" required />
+                        <span asp-validation-for="Deadline" class="text-danger small"></span>
+                        <div class="form-text">e.g. @DateTime.Today.AddDays(7).ToString("yyyy-MM-dd")</div>
+                    </div>
+
+                    <div class="col-12">
+                        <label asp-for="Description" class="form-label fw-bold"><i class="bi bi-textarea-resize"></i> Job Description</label>
+                        <textarea asp-for="Description" class="form-control" rows="5" placeholder="Describe job responsibilities..." required></textarea>
+                        <span asp-validation-for="Description" class="text-danger small"></span>
+                    </div>
+                </div>
+
+                <div class="mt-4 text-end">
+                    <button type="submit" class="btn btn-success"><i class="bi bi-check-circle"></i> Create Job</button>
+                </div>
+            </form>
+        </div>
     </div>
-}
-<form asp-action="Create" method="post">
-    <div asp-validation-summary="ModelOnly" class="text-danger"></div>
-    <div class="form-group mb-3">
-        <label asp-for="Title" class="control-label"></label>
-        <input asp-for="Title" class="form-control" required />
-        <span asp-validation-for="Title" class="text-danger"></span>
-    </div>
-    <div class="form-group mb-3">
-        <label asp-for="Description" class="control-label"></label>
-        <textarea asp-for="Description" class="form-control" rows="5" required></textarea>
-        <span asp-validation-for="Description" class="text-danger"></span>
-    </div>
-    <div class="form-group mb-3">
-        <label asp-for="Location" class="control-label"></label>
-        <input asp-for="Location" class="form-control" required />
-        <span asp-validation-for="Location" class="text-danger"></span>
-    </div>
-    <div class="form-group mb-3">
-        <label asp-for="JobType" class="control-label"></label>
-        <select asp-for="JobType" class="form-control" required>
-            <option value="">Select Job Type</option>
-            <option value="Full-Time">Full-Time</option>
-            <option value="Part-Time">Part-Time</option>
-            <option value="Contract">Contract</option>
-            <option value="Remote">Remote</option>
-        </select>
-        <span asp-validation-for="JobType" class="text-danger"></span>
-    </div>
-    <div class="form-group mb-3">
-        <label asp-for="SalaryRange" class="control-label"></label>
-        <input asp-for="SalaryRange" class="form-control" />
-        <span asp-validation-for="SalaryRange" class="text-danger"></span>
-    </div>
-    <div class="form-group mb-3">
-        <label asp-for="Deadline" class="control-label"></label>
-        <input asp-for="Deadline" class="form-control" type="date" value="@DateTime.Today.AddDays(7).ToString("yyyy-MM-dd")" required />
-        <span asp-validation-for="Deadline" class="text-danger"></span>
-        <small class="form-text text-muted">Format: yyyy-MM-dd (e.g., @DateTime.Today.AddDays(7).ToString("yyyy-MM-dd"))</small>
-    </div>
-    <div class="form-group mt-3">
-        <input type="submit" value="Create" class="btn btn-primary" />
-    </div>
-</form>
+</div>
+
 @section Scripts {
     <partial name="_ValidationScriptsPartial" />
 }

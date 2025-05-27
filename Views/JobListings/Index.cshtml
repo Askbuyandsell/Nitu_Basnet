@@ -3,22 +3,72 @@
 @{
     ViewData["Title"] = "Job Listings";
 }
+<link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css" rel="stylesheet">
 
-<div class="container mt-4">
-    <h2>Job Listings</h2>
-    <form asp-action="Index" method="get" class="mb-3">
-        <div class="row g-3">
+<style>
+    body {
+        background-color: #f8f9fa;
+    }
+
+    .search-bar input::placeholder {
+        font-style: italic;
+        color: #aaa;
+    }
+
+    .card-title {
+        font-weight: 600;
+    }
+
+    .job-card {
+        transition: transform 0.2s ease-in-out;
+    }
+
+        .job-card:hover {
+            transform: translateY(-5px);
+        }
+
+    .job-badge {
+        font-size: 0.8rem;
+        background: #e9ecef;
+        padding: 0.25em 0.6em;
+        border-radius: 0.5rem;
+        margin-right: 0.5rem;
+    }
+
+    .pagination .page-item.active .page-link {
+        background-color: #0d6efd;
+        border-color: #0d6efd;
+    }
+
+    .pagination .page-link {
+        border-radius: 0.5rem;
+        margin: 0 3px;
+    }
+
+    .form-label {
+        font-weight: 500;
+    }
+</style>
+
+<div class="container py-4">
+    <h2 class="mb-4 text-primary">Explore Opportunities</h2>
+
+    <form asp-action="Index" method="get" class="search-bar mb-4">
+        <div class="row g-3 align-items-end">
             <div class="col-md-4">
-                <input type="text" name="search" class="form-control" placeholder="Search by title" value="@ViewBag.Search" />
+                <label class="form-label">Title</label>
+                <input type="text" name="search" class="form-control" placeholder="e.g. Developer" value="@ViewBag.Search" />
             </div>
             <div class="col-md-3">
-                <input type="text" name="jobType" class="form-control" placeholder="Job Type (e.g., Full-Time)" value="@ViewBag.JobType" />
+                <label class="form-label">Job Type</label>
+                <input type="text" name="jobType" class="form-control" placeholder="e.g. Full-Time" value="@ViewBag.JobType" />
             </div>
             <div class="col-md-3">
-                <input type="text" name="location" class="form-control" placeholder="Location (e.g., Kathmandu)" value="@ViewBag.Location" />
+                <label class="form-label">Location</label>
+                <input type="text" name="location" class="form-control" placeholder="e.g. Kathmandu" value="@ViewBag.Location" />
             </div>
-            <div class="col-md-2">
-                <button type="submit" class="btn btn-primary">Search</button>
+            <div class="col-md-2 text-end">
+                <button type="submit" class="btn btn-primary w-100"><i class="bi bi-search"></i> Search</button>
             </div>
         </div>
     </form>
@@ -28,47 +78,58 @@
         <div class="row">
             @foreach (var job in Model)
             {
-                <div class="col-md-4 mb-3">
-                    <div class="card h-100">
+                <div class="col-md-4 mb-4">
+                    <div class="card h-100 shadow-sm job-card">
                         <div class="card-body">
-                            <h5 class="card-title">@(job.Title ?? "N/A")</h5>
-                            <p class="card-text">@(job.Description ?? "No description")</p>
-                            <p><strong>Location:</strong> @(job.Location ?? "N/A")</p>
-                            <p><strong>Job Type:</strong> @(job.JobType ?? "N/A")</p>
-                            <p><strong>Salary:</strong> @(job.SalaryRange ?? "Not specified")</p>
+                            <h5 class="card-title text-dark">@job.Title</h5>
+                            <p class="text-muted small">@job.Description ?? "No description"</p>
+
+                            <div class="mb-2">
+                                <span class="job-badge"><i class="bi bi-geo-alt-fill"></i> @job.Location</span>
+                                <span class="job-badge"><i class="bi bi-briefcase-fill"></i> @job.JobType</span>
+                            </div>
+                            <p class="mb-1"><strong>Salary:</strong> @job.SalaryRange</p>
                             <p><strong>Deadline:</strong> @(job.Deadline != default ? job.Deadline.ToShortDateString() : "N/A")</p>
+
                             @if (User.IsInRole("JobSeeker"))
                             {
-                                <form asp-controller="Applications" asp-action="Create" method="post" enctype="multipart/form-data">
+                                <form asp-controller="Applications" asp-action="Create" method="post" enctype="multipart/form-data" class="mt-2">
                                     @Html.AntiForgeryToken()
                                     <input type="hidden" name="JobId" value="@job.Id" />
                                     <div class="mb-2">
-                                        <label for="cvFile" class="form-label">Upload CV (PDF only)</label>
+                                        <label for="cvFile" class="form-label">Upload CV</label>
                                         <input type="file" name="cvFile" id="cvFile" class="form-control" accept=".pdf" required />
                                     </div>
+
                                     @if (TempData[$"ApplyError_{job.Id}"] != null)
                                     {
                                         <div class="alert alert-danger" role="alert">
                                             @TempData[$"ApplyError_{job.Id}"]
                                         </div>
                                     }
+
                                     @if (TempData[$"ApplySuccess_{job.Id}"] != null)
                                     {
                                         <div class="alert alert-success" role="alert">
                                             @TempData[$"ApplySuccess_{job.Id}"]
                                         </div>
                                     }
-                                    <button type="submit" class="btn btn-success">Apply</button>
+
+                                    <button type="submit" class="btn btn-success btn-sm"><i class="bi bi-send-fill"></i> Apply</button>
                                 </form>
                             }
+
                             @if (User.IsInRole("Employer") && job.EmployerId == User.FindFirst(System.Security.Claims.ClaimTypes.NameIdentifier)?.Value)
                             {
-                                <div class="mt-2">
-                                    <a asp-action="Edit" asp-controller="JobListings" asp-route-id="@job.Id" class="btn btn-warning btn-sm">Edit</a>
-                                    <a asp-action="Delete" asp-controller="JobListings" asp-route-id="@job.Id" class="btn btn-danger btn-sm">Delete</a>
+                                <div class="mt-3 d-flex gap-2">
+                                    <a asp-action="Edit" asp-controller="JobListings" asp-route-id="@job.Id" class="btn btn-warning btn-sm"><i class="bi bi-pencil-fill"></i> Edit</a>
+                                    <a asp-action="Delete" asp-controller="JobListings" asp-route-id="@job.Id" class="btn btn-danger btn-sm"><i class="bi bi-trash-fill"></i> Delete</a>
                                 </div>
                             }
-                            <a asp-action="Details" asp-controller="JobListings" asp-route-id="@job.Id" class="btn btn-info mt-2">Details</a>
+
+                            <a asp-action="Details" asp-controller="JobListings" asp-route-id="@job.Id" class="btn btn-outline-primary mt-3 btn-sm w-100">
+                                <i class="bi bi-info-circle-fill"></i> View Details
+                            </a>
                         </div>
                     </div>
                 </div>
@@ -77,22 +138,24 @@
     }
     else
     {
-        <div class="alert alert-info" role="alert">
-            No jobs found. Try adjusting your search or check back later.
+        <div class="alert alert-info text-center mt-4">
+            <i class="bi bi-exclamation-circle"></i> No jobs found. Try adjusting your search or check back later.
         </div>
     }
 
-    <nav aria-label="Page navigation">
+    <nav aria-label="Job listings pagination" class="mt-4">
         <ul class="pagination justify-content-center">
             <li class="page-item @(ViewBag.Page == 1 ? "disabled" : "")">
                 <a class="page-link" href="@Url.Action("Index", new { page = ViewBag.Page - 1, search = ViewBag.Search, jobType = ViewBag.JobType, location = ViewBag.Location })">Previous</a>
             </li>
+
             @for (int i = 1; i <= ViewBag.TotalPages; i++)
             {
                 <li class="page-item @(i == ViewBag.Page ? "active" : "")">
                     <a class="page-link" href="@Url.Action("Index", new { page = i, search = ViewBag.Search, jobType = ViewBag.JobType, location = ViewBag.Location })">@i</a>
                 </li>
             }
+
             <li class="page-item @(ViewBag.Page == ViewBag.TotalPages ? "disabled" : "")">
                 <a class="page-link" href="@Url.Action("Index", new { page = ViewBag.Page + 1, search = ViewBag.Search, jobType = ViewBag.JobType, location = ViewBag.Location })">Next</a>
             </li>

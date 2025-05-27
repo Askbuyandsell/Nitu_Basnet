@@ -16,7 +16,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("ElevateWorkforceSolutions")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+46fa899f607e6dcba43d65eecfedc0f16029eb2e")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+89cf9f8d66effcb1eb2839dc1477306f5b1d61b3")]
 [assembly: System.Reflection.AssemblyProductAttribute("ElevateWorkforceSolutions")]
 [assembly: System.Reflection.AssemblyTitleAttribute("ElevateWorkforceSolutions")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

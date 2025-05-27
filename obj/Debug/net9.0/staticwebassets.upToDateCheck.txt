@@ -124,3 +124,6 @@ wwwroot\lib\jquery-validation-unobtrusive\dist\jquery.validate.unobtrusive.js
 wwwroot\lib\jquery-validation-unobtrusive\dist\jquery.validate.unobtrusive.min.js
 wwwroot\lib\jquery-validation-unobtrusive\LICENSE.txt
 wwwroot\uploads\cvs\05aa7464-079c-41e4-8b13-f3b704a6d45c_RabinaPradhan_Resume.pdf
+wwwroot\uploads\cvs\1c9a89de-10f7-48cc-823b-f0199d0588ec_AbhijitSitoula_CV.pdf
+wwwroot\uploads\cvs\75cbd8e6-49f2-4923-a3a0-4c4504f94c6c_AbhijitSitoula_CV.pdf
+wwwroot\uploads\cvs\8f335a32-5427-4cfa-9ca3-2a7c14fbe681_Velvrin_CV.pdf

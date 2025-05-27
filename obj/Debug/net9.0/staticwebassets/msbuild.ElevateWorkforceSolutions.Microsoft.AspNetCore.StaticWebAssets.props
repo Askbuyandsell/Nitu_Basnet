@@ -1170,5 +1170,59 @@
       <CopyToPublishDirectory>PreserveNewest</CopyToPublishDirectory>
       <OriginalItemSpec>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\uploads\cvs\05aa7464-079c-41e4-8b13-f3b704a6d45c_RabinaPradhan_Resume.pdf'))</OriginalItemSpec>
     </StaticWebAsset>
+    <StaticWebAsset Include="$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\uploads\cvs\1c9a89de-10f7-48cc-823b-f0199d0588ec_AbhijitSitoula_CV.pdf'))">
+      <SourceType>Package</SourceType>
+      <SourceId>ElevateWorkforceSolutions</SourceId>
+      <ContentRoot>$(MSBuildThisFileDirectory)..\staticwebassets\</ContentRoot>
+      <BasePath>_content/ElevateWorkforceSolutions</BasePath>
+      <RelativePath>uploads/cvs/1c9a89de-10f7-48cc-823b-f0199d0588ec_AbhijitSitoula_CV.pdf</RelativePath>
+      <AssetKind>All</AssetKind>
+      <AssetMode>All</AssetMode>
+      <AssetRole>Primary</AssetRole>
+      <RelatedAsset></RelatedAsset>
+      <AssetTraitName></AssetTraitName>
+      <AssetTraitValue></AssetTraitValue>
+      <Fingerprint>3c110ga6rm</Fingerprint>
+      <Integrity>/eLF8xmqvgL5jP+WDLaGOaf8Lo+Cwkk1Xl4wUzTUO9k=</Integrity>
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+      <CopyToPublishDirectory>PreserveNewest</CopyToPublishDirectory>
+      <OriginalItemSpec>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\uploads\cvs\1c9a89de-10f7-48cc-823b-f0199d0588ec_AbhijitSitoula_CV.pdf'))</OriginalItemSpec>
+    </StaticWebAsset>
+    <StaticWebAsset Include="$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\uploads\cvs\75cbd8e6-49f2-4923-a3a0-4c4504f94c6c_AbhijitSitoula_CV.pdf'))">
+      <SourceType>Package</SourceType>
+      <SourceId>ElevateWorkforceSolutions</SourceId>
+      <ContentRoot>$(MSBuildThisFileDirectory)..\staticwebassets\</ContentRoot>
+      <BasePath>_content/ElevateWorkforceSolutions</BasePath>
+      <RelativePath>uploads/cvs/75cbd8e6-49f2-4923-a3a0-4c4504f94c6c_AbhijitSitoula_CV.pdf</RelativePath>
+      <AssetKind>All</AssetKind>
+      <AssetMode>All</AssetMode>
+      <AssetRole>Primary</AssetRole>
+      <RelatedAsset></RelatedAsset>
+      <AssetTraitName></AssetTraitName>
+      <AssetTraitValue></AssetTraitValue>
+      <Fingerprint>3c110ga6rm</Fingerprint>
+      <Integrity>/eLF8xmqvgL5jP+WDLaGOaf8Lo+Cwkk1Xl4wUzTUO9k=</Integrity>
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+      <CopyToPublishDirectory>PreserveNewest</CopyToPublishDirectory>
+      <OriginalItemSpec>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\uploads\cvs\75cbd8e6-49f2-4923-a3a0-4c4504f94c6c_AbhijitSitoula_CV.pdf'))</OriginalItemSpec>
+    </StaticWebAsset>
+    <StaticWebAsset Include="$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\uploads\cvs\8f335a32-5427-4cfa-9ca3-2a7c14fbe681_Velvrin_CV.pdf'))">
+      <SourceType>Package</SourceType>
+      <SourceId>ElevateWorkforceSolutions</SourceId>
+      <ContentRoot>$(MSBuildThisFileDirectory)..\staticwebassets\</ContentRoot>
+      <BasePath>_content/ElevateWorkforceSolutions</BasePath>
+      <RelativePath>uploads/cvs/8f335a32-5427-4cfa-9ca3-2a7c14fbe681_Velvrin_CV.pdf</RelativePath>
+      <AssetKind>All</AssetKind>
+      <AssetMode>All</AssetMode>
+      <AssetRole>Primary</AssetRole>
+      <RelatedAsset></RelatedAsset>
+      <AssetTraitName></AssetTraitName>
+      <AssetTraitValue></AssetTraitValue>
+      <Fingerprint>jedium49ci</Fingerprint>
+      <Integrity>pXWHv4pGwbDPWiHTJGrGGy0n8eeWpWd45IKpmGRNUxg=</Integrity>
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+      <CopyToPublishDirectory>PreserveNewest</CopyToPublishDirectory>
+      <OriginalItemSpec>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\uploads\cvs\8f335a32-5427-4cfa-9ca3-2a7c14fbe681_Velvrin_CV.pdf'))</OriginalItemSpec>
+    </StaticWebAsset>
   </ItemGroup>
 </Project>

@@ -1,6 +1,6 @@
 {
   "Version": 1,
-  "Hash": "UYllUPnZpjwuHsKcs21ggKCaVT5u+6kIj3krMuSpuyA=",
+  "Hash": "HjeNN1YNXDR4Pg2BdhOWFaP4DGXhaxB04pjzIIG/5I8=",
   "Source": "ElevateWorkforceSolutions",
   "BasePath": "_content/ElevateWorkforceSolutions",
   "Mode": "Default",
@@ -5370,6 +5370,69 @@
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
       "OriginalItemSpec": "wwwroot\\uploads\\cvs\\05aa7464-079c-41e4-8b13-f3b704a6d45c_RabinaPradhan_Resume.pdf"
+    },
+    {
+      "Identity": "E:\\Users\\User\\source\\repos\\ElevateWorkforceSolutions\\wwwroot\\uploads\\cvs\\1c9a89de-10f7-48cc-823b-f0199d0588ec_AbhijitSitoula_CV.pdf",
+      "SourceId": "ElevateWorkforceSolutions",
+      "SourceType": "Discovered",
+      "ContentRoot": "E:\\Users\\User\\source\\repos\\ElevateWorkforceSolutions\\wwwroot\\",
+      "BasePath": "_content/ElevateWorkforceSolutions",
+      "RelativePath": "uploads/cvs/1c9a89de-10f7-48cc-823b-f0199d0588ec_AbhijitSitoula_CV#[.{fingerprint}]?.pdf",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "3c110ga6rm",
+      "Integrity": "/eLF8xmqvgL5jP+WDLaGOaf8Lo+Cwkk1Xl4wUzTUO9k=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\uploads\\cvs\\1c9a89de-10f7-48cc-823b-f0199d0588ec_AbhijitSitoula_CV.pdf"
+    },
+    {
+      "Identity": "E:\\Users\\User\\source\\repos\\ElevateWorkforceSolutions\\wwwroot\\uploads\\cvs\\75cbd8e6-49f2-4923-a3a0-4c4504f94c6c_AbhijitSitoula_CV.pdf",
+      "SourceId": "ElevateWorkforceSolutions",
+      "SourceType": "Discovered",
+      "ContentRoot": "E:\\Users\\User\\source\\repos\\ElevateWorkforceSolutions\\wwwroot\\",
+      "BasePath": "_content/ElevateWorkforceSolutions",
+      "RelativePath": "uploads/cvs/75cbd8e6-49f2-4923-a3a0-4c4504f94c6c_AbhijitSitoula_CV#[.{fingerprint}]?.pdf",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "3c110ga6rm",
+      "Integrity": "/eLF8xmqvgL5jP+WDLaGOaf8Lo+Cwkk1Xl4wUzTUO9k=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\uploads\\cvs\\75cbd8e6-49f2-4923-a3a0-4c4504f94c6c_AbhijitSitoula_CV.pdf"
+    },
+    {
+      "Identity": "E:\\Users\\User\\source\\repos\\ElevateWorkforceSolutions\\wwwroot\\uploads\\cvs\\8f335a32-5427-4cfa-9ca3-2a7c14fbe681_Velvrin_CV.pdf",
+      "SourceId": "ElevateWorkforceSolutions",
+      "SourceType": "Discovered",
+      "ContentRoot": "E:\\Users\\User\\source\\repos\\ElevateWorkforceSolutions\\wwwroot\\",
+      "BasePath": "_content/ElevateWorkforceSolutions",
+      "RelativePath": "uploads/cvs/8f335a32-5427-4cfa-9ca3-2a7c14fbe681_Velvrin_CV#[.{fingerprint}]?.pdf",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "jedium49ci",
+      "Integrity": "pXWHv4pGwbDPWiHTJGrGGy0n8eeWpWd45IKpmGRNUxg=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\uploads\\cvs\\8f335a32-5427-4cfa-9ca3-2a7c14fbe681_Velvrin_CV.pdf"
     }
   ],
   "Endpoints": [
@@ -35468,6 +35531,252 @@
         {
           "Name": "integrity",
           "Value": "sha256-tNRW6CbbGhsK2irFUQC58CVu1T/yLI4rKvPnOuXkYKU="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/cvs/1c9a89de-10f7-48cc-823b-f0199d0588ec_AbhijitSitoula_CV.3c110ga6rm.pdf",
+      "AssetFile": "E:\\Users\\User\\source\\repos\\ElevateWorkforceSolutions\\wwwroot\\uploads\\cvs\\1c9a89de-10f7-48cc-823b-f0199d0588ec_AbhijitSitoula_CV.pdf",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "28333"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "application/pdf"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"/eLF8xmqvgL5jP+WDLaGOaf8Lo+Cwkk1Xl4wUzTUO9k=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 26 May 2025 16:06:26 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "3c110ga6rm"
+        },
+        {
+          "Name": "label",
+          "Value": "uploads/cvs/1c9a89de-10f7-48cc-823b-f0199d0588ec_AbhijitSitoula_CV.pdf"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-/eLF8xmqvgL5jP+WDLaGOaf8Lo+Cwkk1Xl4wUzTUO9k="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/cvs/1c9a89de-10f7-48cc-823b-f0199d0588ec_AbhijitSitoula_CV.pdf",
+      "AssetFile": "E:\\Users\\User\\source\\repos\\ElevateWorkforceSolutions\\wwwroot\\uploads\\cvs\\1c9a89de-10f7-48cc-823b-f0199d0588ec_AbhijitSitoula_CV.pdf",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "28333"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "application/pdf"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"/eLF8xmqvgL5jP+WDLaGOaf8Lo+Cwkk1Xl4wUzTUO9k=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 26 May 2025 16:06:26 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-/eLF8xmqvgL5jP+WDLaGOaf8Lo+Cwkk1Xl4wUzTUO9k="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/cvs/75cbd8e6-49f2-4923-a3a0-4c4504f94c6c_AbhijitSitoula_CV.3c110ga6rm.pdf",
+      "AssetFile": "E:\\Users\\User\\source\\repos\\ElevateWorkforceSolutions\\wwwroot\\uploads\\cvs\\75cbd8e6-49f2-4923-a3a0-4c4504f94c6c_AbhijitSitoula_CV.pdf",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "28333"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "application/pdf"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"/eLF8xmqvgL5jP+WDLaGOaf8Lo+Cwkk1Xl4wUzTUO9k=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 26 May 2025 20:24:22 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "3c110ga6rm"
+        },
+        {
+          "Name": "label",
+          "Value": "uploads/cvs/75cbd8e6-49f2-4923-a3a0-4c4504f94c6c_AbhijitSitoula_CV.pdf"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-/eLF8xmqvgL5jP+WDLaGOaf8Lo+Cwkk1Xl4wUzTUO9k="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/cvs/75cbd8e6-49f2-4923-a3a0-4c4504f94c6c_AbhijitSitoula_CV.pdf",
+      "AssetFile": "E:\\Users\\User\\source\\repos\\ElevateWorkforceSolutions\\wwwroot\\uploads\\cvs\\75cbd8e6-49f2-4923-a3a0-4c4504f94c6c_AbhijitSitoula_CV.pdf",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "28333"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "application/pdf"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"/eLF8xmqvgL5jP+WDLaGOaf8Lo+Cwkk1Xl4wUzTUO9k=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 26 May 2025 20:24:22 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-/eLF8xmqvgL5jP+WDLaGOaf8Lo+Cwkk1Xl4wUzTUO9k="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/cvs/8f335a32-5427-4cfa-9ca3-2a7c14fbe681_Velvrin_CV.jedium49ci.pdf",
+      "AssetFile": "E:\\Users\\User\\source\\repos\\ElevateWorkforceSolutions\\wwwroot\\uploads\\cvs\\8f335a32-5427-4cfa-9ca3-2a7c14fbe681_Velvrin_CV.pdf",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "28335"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "application/pdf"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"pXWHv4pGwbDPWiHTJGrGGy0n8eeWpWd45IKpmGRNUxg=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 26 May 2025 13:04:59 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "jedium49ci"
+        },
+        {
+          "Name": "label",
+          "Value": "uploads/cvs/8f335a32-5427-4cfa-9ca3-2a7c14fbe681_Velvrin_CV.pdf"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-pXWHv4pGwbDPWiHTJGrGGy0n8eeWpWd45IKpmGRNUxg="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/cvs/8f335a32-5427-4cfa-9ca3-2a7c14fbe681_Velvrin_CV.pdf",
+      "AssetFile": "E:\\Users\\User\\source\\repos\\ElevateWorkforceSolutions\\wwwroot\\uploads\\cvs\\8f335a32-5427-4cfa-9ca3-2a7c14fbe681_Velvrin_CV.pdf",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "28335"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "application/pdf"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"pXWHv4pGwbDPWiHTJGrGGy0n8eeWpWd45IKpmGRNUxg=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 26 May 2025 13:04:59 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-pXWHv4pGwbDPWiHTJGrGGy0n8eeWpWd45IKpmGRNUxg="
         }
       ]
     }

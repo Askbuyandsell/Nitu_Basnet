@@ -55,7 +55,7 @@ namespace ElevateWorkforceSolutions.Controllers
             return View(jobs);
         }
 
-        // GET: JobListings/Details/5
+        // GET: JobListings/Details
         [AllowAnonymous]
         public async Task<IActionResult> Details(int? id)
         {
